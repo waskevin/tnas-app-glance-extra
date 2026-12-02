@@ -1,0 +1,12 @@
+pages:
+  - name: Home
+    columns:
+      - size: full
+        widgets:
+          - type: clock
+            hour-format: 24h
+          - type: rss
+            title: Self-hosted news
+            feeds:
+              - url: https://selfh.st/rss/
+                limit: 5
