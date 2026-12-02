@@ -1,0 +1,9 @@
+services:
+  glance-extra-tnas:
+    image: glanceapp/glance:v0.8.8
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "35556:8080"
+    volumes:
+      - ./config:/app/config
