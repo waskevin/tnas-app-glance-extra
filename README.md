@@ -11,3 +11,5 @@ Glance is a lightweight self-hosted dashboard. This repository contains the offl
 - Persistent configuration: `./config:/app/config`
 
 The included configuration is a minimal public-feed dashboard. Do not add tokens, passwords, or private URLs to this repository.
+- Feedback: please open a GitHub Issue with the app version, architecture, logs, and reproduction steps.
+- Package version: `1.0.2`
